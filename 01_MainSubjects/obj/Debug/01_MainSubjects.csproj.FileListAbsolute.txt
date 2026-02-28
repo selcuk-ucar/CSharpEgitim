@@ -1,0 +1,8 @@
+D:\workspaces-personal\CSharpEgitimKampi\01_MainSubjects\bin\Debug\01_MainSubjects.exe.config
+D:\workspaces-personal\CSharpEgitimKampi\01_MainSubjects\bin\Debug\01_MainSubjects.exe
+D:\workspaces-personal\CSharpEgitimKampi\01_MainSubjects\bin\Debug\01_MainSubjects.pdb
+D:\workspaces-personal\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.csproj.AssemblyReference.cache
+D:\workspaces-personal\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.csproj.CoreCompileInputs.cache
+D:\workspaces-personal\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.exe
+D:\workspaces-personal\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.pdb
+D:\workspaces-personal\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.exe.config

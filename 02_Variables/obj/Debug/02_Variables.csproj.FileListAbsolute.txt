@@ -1,0 +1,7 @@
+D:\workspaces-personal\CSharpEgitimKampi\02_Variables\bin\Debug\02_Variables.exe.config
+D:\workspaces-personal\CSharpEgitimKampi\02_Variables\bin\Debug\02_Variables.exe
+D:\workspaces-personal\CSharpEgitimKampi\02_Variables\bin\Debug\02_Variables.pdb
+D:\workspaces-personal\CSharpEgitimKampi\02_Variables\obj\Debug\02_Variables.csproj.AssemblyReference.cache
+D:\workspaces-personal\CSharpEgitimKampi\02_Variables\obj\Debug\02_Variables.csproj.CoreCompileInputs.cache
+D:\workspaces-personal\CSharpEgitimKampi\02_Variables\obj\Debug\02_Variables.exe
+D:\workspaces-personal\CSharpEgitimKampi\02_Variables\obj\Debug\02_Variables.pdb
